@@ -1,34 +1,36 @@
+# CloudFolio – Serverless Portfolio Website
 
-# CloudFolio – Professional Developer Portfolio
+## Project Overview
+CloudFolio is my personal portfolio website created to showcase my profile, technical skills, projects and contact information.
 
-## About
-A responsive personal portfolio website developed as
-part of the SkillMe Cloud Engineering Internship.
-
-## Technologies
+## Technologies Used
 - HTML5
 - CSS3
-- AWS (planned integration)
+- Amazon S3
+- GitHub
 
 ## Features
-- Professional profile section
-- About Me
-- Technical Skills
-- Featured Projects
-- Clickable Gmail, LinkedIn and GitHub links
-- Responsive design
+- Professional portfolio homepage
+- About section
+- Technical skills section
+- Projects section
+- Contact information
+- Responsive styling
 
-## Project Structure
-CloudFolio/
-├── index.html
-├── style.css
-├── README.md
-└── images/
-    └── profile.jpg
+## AWS Deployment
+The website is hosted using Amazon S3 Static Website Hosting.
 
-## AWS Integration
-AWS S3 hosting and serverless backend integration
-are planned for subsequent internship stages.
+## Live Website
+http://charanya-bestha.s3-website-ap-southeast-2.amazonaws.com
 
-## Developer
+## GitHub Repository
+https://github.com/besthacharanya-star/Cloud-Folio
+
+## Internship Task
+SkillMe Cloud – AWS Technical Engineering Internship
+
+**Week 1: Portfolio Website and AWS S3 Static Website Hosting**
+
+## Author
 Bestha Charanya
+
