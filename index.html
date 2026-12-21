@@ -1,133 +1,6 @@
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bestha Charanya | Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-
-<body>
-
-<header>
-    <nav class="navbar">
-        <a href="#home" class="logo">Bestha <span>Charanya</span></a>
-
-        <ul class="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
-</header>
-
-<section id="home" class="hero">
-
-    <div class="hero-content">
-        <p class="intro">WELCOME TO MY PORTFOLIO</p>
-
-        <h1>Hello, I'm <span>Bestha Charanya</span></h1>
-
-        <h2>Computer Science and Engineering Student</h2>
-
-        <p class="description">
-            Aspiring Full Stack Developer | Cloud Computing Enthusiast.
-            I enjoy learning new technologies and developing practical projects.
-        </p>
-
-        <div class="hero-buttons">
-            <a href="#contact" class="btn">Contact Me</a>
-            <a href="#projects" class="btn outline">View Projects</a>
-        </div>
-    </div>
-
-    <div class="hero-image">
-        <img src="profile.png" alt="Bestha Charanya">
-    </div>
-
-</section>
-
-<!-- ABOUT SECTION -->
-<section id="about" class="section">
-
-    <p class="section-tag">GET TO KNOW ME</p>
-
-    <h2>About Me</h2>
-
-    <p class="about-description">
-        I am Bestha Charanya, a Computer Science and Engineering student
-        interested in Full Stack Development and Cloud Computing.
-        I enjoy learning new technologies and developing practical projects.
-        I am continuously improving my programming and problem-solving skills.
-    </p>
-
-</section>
-
-<!-- SKILLS SECTION -->
-<section id="skills" class="section">
-
-    <p class="section-tag">MY EXPERTISE</p>
-
-    <h2>Technical Skills</h2>
-
-    <div class="skills-grid">
-        <div class="skill-card">Java</div>
-        <div class="skill-card">HTML5</div>
-        <div class="skill-card">CSS3</div>
-        <div class="skill-card">Spring Boot</div>
-        <div class="skill-card">MySQL</div>
-        <div class="skill-card">AWS Basics</div>
-        <div class="skill-card">Python Basics</div>
-    </div>
-
-</section>
-
-<!-- PROJECTS SECTION -->
-<section id="projects" class="section">
-
-    <p class="section-tag">MY WORK</p>
-
-    <h2>Featured Projects</h2>
-
-    <div class="projects-grid">
-
-        <div class="project-card">
-            <h3>Blood Donation Management System</h3>
-
-            <p>
-                A Java Full Stack project designed to manage blood donors
-                and blood requests using Spring Boot and MySQL.
-            </p>
-
-            <div class="project-tags">
-                Java | Spring Boot | MySQL
-            </div>
-        </div>
-
-        <div class="project-card">
-            <h3>CloudFolio - Serverless Portfolio</h3>
-
-            <p>
-                A personal portfolio project using HTML, CSS, AWS Lambda,
-                API Gateway, DynamoDB and CloudFront.
-            </p>
-
-            <div class="project-tags">
-                HTML | CSS | AWS | Python
-            </div>
-        </div>
-
-    </div>
-
-</section>
-
 <!-- CONTACT SECTION -->
 <section id="contact" class="section">
-
-    <p class="section-tag">LET'S CONNECT</p>
 
     <h2>Contact Me</h2>
 
@@ -137,124 +10,54 @@
 
     <div class="contact-links">
 
-        <a class="contact-item"
-           href="mailto:besthacharanya@gmail.com">
-            <span class="contact-icon">@</span>
+        <a href="mailto:besthacharanya@gmail.com"
+           class="contact-item">
+            <span class="contact-icon">✉</span>
             Gmail
         </a>
 
-        <a class="contact-item"
-           href="https://www.linkedin.com/in/charanyabestha"
+        <a href="https://www.linkedin.com/in/charanyabestha"
            target="_blank"
-           rel="noopener noreferrer">
+           rel="noopener noreferrer"
+           class="contact-item">
             <span class="contact-icon">in</span>
             LinkedIn
         </a>
 
-        <a class="contact-item"
-           href="https://github.com/besthacharanya-star"
+        <a href="https://github.com/besthacharanya-star"
            target="_blank"
-           rel="noopener noreferrer">
+           rel="noopener noreferrer"
+           class="contact-item">
             <span class="contact-icon">GH</span>
             GitHub
         </a>
 
     </div>
 
-    <!-- AWS CONTACT FORM -->
+    <h3>Send Message</h3>
+
     <form id="contactForm">
 
-        <input
-            type="text"
-            id="name"
-            placeholder="Your Name"
-            required
-        >
+        <input type="text"
+               id="name"
+               placeholder="Your Name"
+               required>
 
-        <input
-            type="email"
-            id="email"
-            placeholder="Your Email"
-            required
-        >
+        <input type="email"
+               id="email"
+               placeholder="Your Email"
+               required>
 
-        <textarea
-            id="message"
-            placeholder="Your Message"
-            required
-        ></textarea>
+        <textarea id="message"
+                  placeholder="Your Message"
+                  required></textarea>
 
-        <button type="submit" id="submitButton">
+        <button type="submit" class="btn" id="submitButton">
             Send Message
         </button>
 
+        <p id="responseMessage"></p>
+
     </form>
 
-    <p id="responseMessage" role="status" aria-live="polite"></p>
-
 </section>
-
-<footer>
-    <p>© 2026 Bestha Charanya | All Rights Reserved</p>
-    <p>AWS Cloud Deployment – Automated with GitHub Actions 🚀</p>
-</footer>
-
-<script>
-const form = document.getElementById("contactForm");
-const responseMessage = document.getElementById("responseMessage");
-const submitButton = document.getElementById("submitButton");
-
-const API_URL =
-    "https://3klt36i5s8.execute-api.ap-southeast-2.amazonaws.com/contact";
-
-form.addEventListener("submit", async function(event) {
-    event.preventDefault();
-
-    const data = {
-        name: document.getElementById("name").value.trim(),
-        email: document.getElementById("email").value.trim(),
-        message: document.getElementById("message").value.trim()
-    };
-
-    if (!data.name || !data.email || !data.message) {
-        responseMessage.textContent = "Please fill in all fields.";
-        return;
-    }
-
-    submitButton.disabled = true;
-    responseMessage.textContent = "Sending your message...";
-
-    try {
-        const response = await fetch(API_URL, {
-            method: "POST",
-            headers: {
-                "Content-Type": "application/json"
-            },
-            body: JSON.stringify(data)
-        });
-
-        const result = await response.json();
-
-        if (!response.ok) {
-            throw new Error(result.error || "Submission failed");
-        }
-
-        responseMessage.textContent =
-            result.message || "Thanks, message sent!";
-
-        form.reset();
-
-    } catch (error) {
-        console.error("Contact form error:", error);
-
-        responseMessage.textContent =
-            "Unable to send your message. Please try again.";
-
-    } finally {
-        submitButton.disabled = false;
-    }
-});
-</script>
-
-</body>
-</html>
