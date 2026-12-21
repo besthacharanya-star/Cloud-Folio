@@ -1,65 +1,60 @@
-# CloudFolio – Serverless Portfolio Website
+# CloudFolio – AWS Cloud Portfolio
 
 ## Project Overview
-CloudFolio is my personal portfolio website created to showcase my profile, technical skills, projects, and contact information. It includes a serverless contact form powered by AWS Lambda and API Gateway.
+
+CloudFolio is a personal portfolio website hosted on Amazon S3. It showcases my profile, technical skills, projects, and contact information.
+
+The contact form uses AWS serverless services to receive and store visitor messages.
 
 ## Technologies Used
+
 - HTML5
 - CSS3
 - JavaScript
-- Python
 - Amazon S3
 - AWS Lambda
 - Amazon API Gateway
-- Amazon CloudWatch
-- GitHub
+- Amazon DynamoDB
+- AWS IAM
 
-## Features
-- Professional portfolio homepage
-- About section
-- Technical skills section
-- Projects section
-- Contact information
-- Responsive styling
-- Functional serverless contact form
-- Form submission through API Gateway
-- Contact request processing using AWS Lambda
-- Submission logs recorded in CloudWatch
+## AWS Architecture
 
-## AWS Deployment
+1. **Amazon S3:** Hosts the static portfolio website.
+2. **Amazon API Gateway:** Receives contact form requests.
+3. **AWS Lambda:** Processes contact form submissions.
+4. **Amazon DynamoDB:** Stores submitted contact messages.
+5. **AWS IAM:** Provides the required permissions for Lambda to access DynamoDB.
 
-The portfolio website is hosted using Amazon S3 Static Website Hosting.
+## Contact Form Workflow
 
-The contact form uses:
-1. AWS API Gateway to receive HTTP POST requests.
-2. AWS Lambda to process contact form submissions.
-3. Amazon CloudWatch to monitor and record submissions.
+1. A visitor enters their name, email, and message.
+2. The frontend sends the form data to API Gateway.
+3. API Gateway invokes the Lambda function.
+4. Lambda processes the submitted information.
+5. The contact message is stored in the DynamoDB table named `contact-messages`.
+6. The website displays a success message after successful submission.
 
-## Live Website
-http://charanya-bestha.s3-website-ap-southeast-2.amazonaws.com
+## Validation and Testing
 
-## GitHub Repository
-https://github.com/besthacharanya-star/Cloud-Folio
+- Tested successful contact form submission.
+- Verified that submitted messages were saved in DynamoDB.
+- Tested required-field validation for Name.
+- Tested required-field validation for Email.
+- Tested required-field validation for Message.
 
-## Internship Tasks
+## Learning Outcomes
 
-**SkillMe Cloud – AWS Technical Engineering Internship**
+Through this project, I gained practical experience with:
 
-### Week 1: Portfolio Website and AWS S3 Static Website Hosting
-- Created a personal portfolio website.
-- Hosted the website on Amazon S3.
-- Configured an AWS budget alert.
+- Hosting static websites using Amazon S3.
+- Building serverless APIs using AWS Lambda and API Gateway.
+- Storing application data in Amazon DynamoDB.
+- Configuring IAM permissions.
+- Testing frontend form validation and backend integration.
 
-### Week 2: Contact Form API with Lambda and API Gateway
-- Created a Python AWS Lambda function.
-- Configured an API Gateway HTTP API.
-- Integrated the POST /contact route with Lambda.
-- Configured CORS for the S3 website.
-- Tested contact form submissions.
-- Verified submission logs using CloudWatch.
+## Project Information
 
-## Author
-Bestha Charanya
+**Project Name:** CloudFolio  
+**Developer:** Bestha Charanya  
+**Domain:** Full Stack Development and AWS Cloud Computing
 
-Computer Science and Engineering Student
-Aspiring Full Stack Developer | Cloud Computing Enthusiast
