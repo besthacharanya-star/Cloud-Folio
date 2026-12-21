@@ -11,9 +11,10 @@
 <body>
 
 <header>
-    <nav>
-        <h2>Bestha Charanya</h2>
-        <ul>
+    <nav class="navbar">
+        <a href="#home" class="logo">Bestha <span>Charanya</span></a>
+
+        <ul class="nav-links">
             <li><a href="#home">Home</a></li>
             <li><a href="#about">About</a></li>
             <li><a href="#skills">Skills</a></li>
@@ -24,79 +25,145 @@
 </header>
 
 <section id="home" class="hero">
-    <div>
+
+    <div class="hero-content">
+        <p class="intro">WELCOME TO MY PORTFOLIO</p>
+
         <h1>Hello, I'm <span>Bestha Charanya</span></h1>
+
         <h2>Computer Science and Engineering Student</h2>
-        <p>Aspiring Full Stack Developer | Cloud Computing Enthusiast</p>
-        <a href="#contact" class="btn">Contact Me</a>
+
+        <p class="description">
+            Aspiring Full Stack Developer | Cloud Computing Enthusiast.
+            I enjoy learning new technologies and developing practical projects.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#contact" class="btn">Contact Me</a>
+            <a href="#projects" class="btn outline">View Projects</a>
+        </div>
     </div>
 
-    <img src="profile.png" alt="Bestha Charanya">
+    <div class="hero-image">
+        <img src="profile.png" alt="Bestha Charanya">
+    </div>
+
 </section>
 
-<section id="about">
+<!-- ABOUT SECTION -->
+<section id="about" class="section">
+
+    <p class="section-tag">GET TO KNOW ME</p>
+
     <h2>About Me</h2>
-    <p>
+
+    <p class="about-description">
         I am Bestha Charanya, a Computer Science and Engineering student
         interested in Full Stack Development and Cloud Computing.
         I enjoy learning new technologies and developing practical projects.
         I am continuously improving my programming and problem-solving skills.
     </p>
+
 </section>
 
-<section id="skills">
-    <h2>My Skills</h2>
+<!-- SKILLS SECTION -->
+<section id="skills" class="section">
 
-    <div class="cards">
-        <div class="card">Java</div>
-        <div class="card">HTML5</div>
-        <div class="card">CSS3</div>
-        <div class="card">Spring Boot</div>
-        <div class="card">MySQL</div>
-        <div class="card">AWS Basics</div>
-        <div class="card">Python Basics</div>
+    <p class="section-tag">MY EXPERTISE</p>
+
+    <h2>Technical Skills</h2>
+
+    <div class="skills-grid">
+        <div class="skill-card">Java</div>
+        <div class="skill-card">HTML5</div>
+        <div class="skill-card">CSS3</div>
+        <div class="skill-card">Spring Boot</div>
+        <div class="skill-card">MySQL</div>
+        <div class="skill-card">AWS Basics</div>
+        <div class="skill-card">Python Basics</div>
     </div>
+
 </section>
 
-<section id="projects">
-    <h2>My Projects</h2>
+<!-- PROJECTS SECTION -->
+<section id="projects" class="section">
 
-    <div class="project">
-        <h3>Blood Donation Management System</h3>
-        <p>
-            A Java Full Stack project designed to manage blood donors
-            and blood requests using Spring Boot and MySQL.
-        </p>
+    <p class="section-tag">MY WORK</p>
+
+    <h2>Featured Projects</h2>
+
+    <div class="projects-grid">
+
+        <div class="project-card">
+            <h3>Blood Donation Management System</h3>
+
+            <p>
+                A Java Full Stack project designed to manage blood donors
+                and blood requests using Spring Boot and MySQL.
+            </p>
+
+            <div class="project-tags">
+                Java | Spring Boot | MySQL
+            </div>
+        </div>
+
+        <div class="project-card">
+            <h3>CloudFolio - Serverless Portfolio</h3>
+
+            <p>
+                A personal portfolio project using HTML, CSS, AWS Lambda,
+                API Gateway, DynamoDB and CloudFront.
+            </p>
+
+            <div class="project-tags">
+                HTML | CSS | AWS | Python
+            </div>
+        </div>
+
     </div>
 
-    <div class="project">
-        <h3>CloudFolio - Serverless Portfolio</h3>
-        <p>
-            A personal portfolio project using HTML, CSS, Python,
-            AWS Lambda, API Gateway and CloudWatch.
-        </p>
-    </div>
 </section>
 
-<section id="contact">
+<!-- CONTACT SECTION -->
+<section id="contact" class="section">
+
+    <p class="section-tag">LET'S CONNECT</p>
+
     <h2>Contact Me</h2>
 
-    <p>
-        Email:
-        <a href="mailto:besthacharanya@gmail.com">
-            besthacharanya@gmail.com
+    <p class="contact-description">
+        Feel free to connect with me through email, LinkedIn or GitHub.
+    </p>
+
+    <div class="contact-links">
+
+        <a class="contact-item"
+           href="mailto:besthacharanya@gmail.com">
+            <span class="contact-icon">@</span>
+            Gmail
         </a>
-    </p>
 
-    <p>
-        <a href="https://www.linkedin.com/in/charanyabestha"
-           target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        |
-        <a href="https://github.com/besthacharya-star"
-           target="_blank" rel="noopener noreferrer">GitHub</a>
-    </p>
+        <a class="contact-item"
+           href="https://www.linkedin.com/in/charanyabestha"
+           target="_blank"
+           rel="noopener noreferrer">
+            <span class="contact-icon">in</span>
+            LinkedIn
+        </a>
 
+        <a class="contact-item"
+           href="https://github.com/besthacharanya-star"
+           target="_blank"
+           rel="noopener noreferrer">
+            <span class="contact-icon">GH</span>
+            GitHub
+        </a>
+
+    </div>
+
+    <!-- AWS CONTACT FORM -->
     <form id="contactForm">
+
         <input
             type="text"
             id="name"
@@ -120,13 +187,16 @@
         <button type="submit" id="submitButton">
             Send Message
         </button>
+
     </form>
 
     <p id="responseMessage" role="status" aria-live="polite"></p>
+
 </section>
 
 <footer>
     <p>© 2026 Bestha Charanya | All Rights Reserved</p>
+    <p>AWS Cloud Deployment – Automated with GitHub Actions 🚀</p>
 </footer>
 
 <script>
@@ -179,11 +249,12 @@ form.addEventListener("submit", async function(event) {
 
         responseMessage.textContent =
             "Unable to send your message. Please try again.";
+
     } finally {
         submitButton.disabled = false;
     }
 });
 </script>
-   <p>AWS Cloud Deployment – Automated with GitHub Actions 🚀</p>
+
 </body>
 </html>
